@@ -1,6 +1,6 @@
 # Abiye Enzo
 
-Développeur logiciel et sécurité à Douala, au Cameroun. Cofondateur et directeur technique de TechBros.Space, fondateur d'Æ Corporation. J'écris des logiciels à toutes les couches, du secteur de démarrage jusqu'à l'écran.
+Développeur logiciel et sécurité. PDG, fondateur et directeur technique de TechBros.Space, agence numérique à Douala, et fondateur d'Æ Corporation. J'écris des logiciels à toutes les couches, du secteur de démarrage jusqu'à l'écran.
 
 [![Le Æ en cinq plaques, une par couche](https://abiyeenzo.github.io/assets/og-fr.jpg)](https://abiyeenzo.github.io)
 
@@ -16,7 +16,7 @@ Développeur logiciel et sécurité à Douala, au Cameroun. Cofondateur et direc
 | Langage | [Easy Language](https://github.com/abiyeenzo/easy-language) | Langage de programmation en français, avec éditeur et débogueur | C |
 | Noyau | [LilOS](https://github.com/abiyeenzo/lilos) | Système d'exploitation x86 écrit de zéro, [à essayer dans le navigateur](https://abiyeenzo.github.io/lilos/) | C, assembleur |
 
-Aussi : [DiscBox](https://github.com/abiyeenzo/discbox), [Sans Trace](https://github.com/abiyeenzo/sans-trace), [ChatSecure AES256](https://github.com/abiyeenzo/chat-secure-aes256), [QR Pointage](https://github.com/abiyeenzo/qr_pointage_system).
+Aussi : [git-repo-finder](https://github.com/abiyeenzo/git-repo-finder), [DiscBox](https://github.com/abiyeenzo/discbox), [Sans Trace](https://github.com/abiyeenzo/sans-trace), [ChatSecure AES256](https://github.com/abiyeenzo/chat-secure-aes256), [QR Pointage](https://github.com/abiyeenzo/qr_pointage_system).
 
 ## Sécurité
 
