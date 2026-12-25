@@ -12,7 +12,7 @@ Développeur logiciel et sécurité. PDG, fondateur et directeur technique de Te
 |---|---|---|---|
 | Interface | [Take The Flag](https://github.com/abiyeenzo/take-the-flag) | Jeu de capture de drapeau sur [Roblox](https://www.roblox.com/games/9837048251/Take-The-Flag-If-You-Can) | Lua |
 | Application | [TOTP Companion](https://apps.microsoft.com/detail/9NFXJDT6GWN0) | Codes de double authentification, sur le Microsoft Store | C# |
-| Réseau | [Sentinel Net](https://github.com/abiyeenzo/sentinel-net) | Scanner réseau défensif pour périmètres autorisés | Go |
+| Réseau | [Sentinel Net](https://github.com/abiyeenzo/sentinel-net) | Scanner réseau défensif : failles connues, surveillance et rapport dirigeant | Go |
 | Langage | [Easy Language](https://github.com/abiyeenzo/easy-language) | Langage de programmation en français, avec éditeur et débogueur | C |
 | Noyau | [LilOS](https://github.com/abiyeenzo/lilos) | Système d'exploitation x86 écrit de zéro, [à essayer dans le navigateur](https://abiyeenzo.github.io/lilos/) | C, assembleur |
 
